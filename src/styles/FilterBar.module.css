@@ -1,0 +1,51 @@
+.filterBar {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+  border-bottom: 2px solid var(--color-border-light);
+  padding-bottom: var(--spacing-lg);
+}
+
+.filterButton {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  position: relative;
+  margin-bottom: -var(--spacing-lg);
+  padding-bottom: calc(var(--spacing-lg) + 3px);
+}
+
+.filterButton:hover {
+  color: var(--color-text-primary);
+}
+
+.filterButton.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.filterButton:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .filterBar {
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+  }
+
+  .filterButton {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: var(--font-size-xs);
+    margin-bottom: -var(--spacing-md);
+    padding-bottom: calc(var(--spacing-md) + 3px);
+  }
+}
